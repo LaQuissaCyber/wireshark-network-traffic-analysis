@@ -49,14 +49,14 @@ All activities were conducted within an authorized educational lab environment.
 ### ARP Packet Analysis
 Captured ARP traffic to examine how devices resolve IP addresses to MAC addresses within a local network.
 
-![ARP Analysis](arp-packet-analysis.png)
+![ARP Analysis](arp-packet-analysis.png.png)
 
 ### UDP Packet Analysis
 Examined UDP datagrams, including source and destination ports, to understand connectionless network communication.
 
-![UDP Analysis](udp-packet-analysis.png)
+![UDP Analysis](udp-packet-analysis.png.png)
 
 ### Email Traffic Analysis
 Applied Wireshark display filters to isolate POP traffic and investigate the security risks associated with unencrypted email communications.
 
-![POP Traffic Analysis](pop-traffic-analysis.png)
+![POP Traffic Analysis](pop-traffic-analysis.png.png)
